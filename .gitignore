@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dati e modelli (non versionati)
+*.zip
+*.keras
+*.h5
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
